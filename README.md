@@ -1,7 +1,5 @@
 # Hi, I'm Raoul Sadi (sirw4ffles)
 
-I'm a first-year Marine Technology student at TU Delft, with a strong interest in computational finance.
-
 ## Projects
 
 - **[Computer sketching portfolio (MT1456)](https://github.com/sirw4ffles/MT1456-Computerschetsen-Portfolio)**: ship and crane modelling in Rhino, including a midship section, a lines plan and a deck crane. Written in Dutch.
