@@ -2,7 +2,7 @@
 
 ## Projects
 
-- **[Computer sketching portfolio (MT1456)](https://github.com/sirw4ffles/MT1456-Computerschetsen-Portfolio)**: ship and crane modelling in Rhino, including a midship section, a lines plan and a deck crane. Written in Dutch.
+- **[Computer sketching portfolio (MT1456)](https://github.com/sirw4ffles/MT1456-Computerschetsen-Portfolio)**: ship and crane modelling in Rhino, including a midship section, a lines plan and a deck crane.
 - **[Integration project (MT1463)](https://github.com/sirw4ffles/MT1463-integratie-projecten)**: Python and MATLAB code for hydrostatic calculations, data processing and plotting.
 
 ## Tools
