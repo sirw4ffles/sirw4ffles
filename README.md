@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Raoul Sadi (sirw4ffles)
 
-<!--
-**sirw4ffles/sirw4ffles** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a first-year Marine Technology student at TU Delft, with a strong interest in computational finance.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Computer sketching portfolio (MT1456)](https://github.com/sirw4ffles/MT1456-Computerschetsen-Portfolio)**: ship and crane modelling in Rhino, including a midship section, a lines plan and a deck crane. Written in Dutch.
+- **[Integration project (MT1463)](https://github.com/sirw4ffles/MT1463-integratie-projecten)**: Python and MATLAB code for hydrostatic calculations, data processing and plotting.
+
+## Tools
+
+Rhino 8 · Python · MATLAB · Spyder · VS Code
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/raoul-sadi-a1a275311/)
