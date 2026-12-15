@@ -2,8 +2,8 @@
 
 ## Projects/portfolios
 
-- **[Computer sketching portfolio (MT1456)](https://github.com/sirw4ffles/MT1456-Computerschetsen-Portfolio)**: ship and crane modelling in Rhino, including a midship section, a numerous lijnenplanen and a deck crane.
-- **[Integration project (MT1463)](https://github.com/sirw4ffles/MT1463-integratie-projecten)**: Python and MATLAB code for hydrostatic calculations, needed for hull generation.
+- **[Computer sketching portfolio (MT1456)](https://github.com/sirw4ffles/MT1456-Computerschetsen-Portfolio)**: ship and crane modelling in Rhino, including a midship section, numerous lijnenplanen, and a deck crane.
+- **[Integration project (MT1463)](https://github.com/sirw4ffles/MT1463-integratie-projecten)**: Python and MATLAB code for hydrostatic calculations that feed into hull generation.
 
 "The math determines the Architecture"
 
